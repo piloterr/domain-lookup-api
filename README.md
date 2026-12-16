@@ -16,9 +16,9 @@ Use it to render, unlock, crawl or enrich any website or domain without running 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Domain DNSBL API](#domain-dnsbl-api) | `/v2/domain/dnsbl` | 1 | Check if a domain or IP address is listed in DNS-based blacklists (DNSBL), with detailed provider-level detection and category information. |
-| [Domain Malicious API](#domain-malicious-api) | `/v2/domain/malicious` | 1 | Check if a domain or IP address has been flagged as malicious across multiple threat intelligence feeds, with source attribution. |
-| [Domain Whois API](#domain-whois-api) | `/v2/domain/whois` | 1 | Retrieve WHOIS registration data for any domain, including registration dates, registrar details, name servers, and contact information. |
+| [Domain DNSBL API](#domain-dnsbl-api) | `/v2/domain/dnsbl` | 100 | Check if a domain or IP address is listed in DNS-based blacklists (DNSBL), with detailed provider-level detection and category information. |
+| [Domain Malicious API](#domain-malicious-api) | `/v2/domain/malicious` | 100 | Check if a domain or IP address has been flagged as malicious across multiple threat intelligence feeds, with source attribution. |
+| [Domain Whois API](#domain-whois-api) | `/v2/domain/whois` | 100 | Retrieve WHOIS registration data for any domain, including registration dates, registrar details, name servers, and contact information. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Check if a domain or IP address is listed in DNS-based blacklists (DNSBL), with detailed provider-level detection and category information.
 
-`GET | POST https://api.piloterr.com/v2/domain/dnsbl` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/domain/dnsbl` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -199,7 +199,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Check if a domain or IP address has been flagged as malicious across multiple threat intelligence feeds, with source attribution.
 
-`GET | POST https://api.piloterr.com/v2/domain/malicious` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/domain/malicious` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -302,7 +302,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve WHOIS registration data for any domain, including registration dates, registrar details, name servers, and contact information.
 
-`GET | POST https://api.piloterr.com/v2/domain/whois` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/domain/whois` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -552,7 +552,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/domain/dnsbl` **1**, `/v2/domain/malicious` **1**, `/v2/domain/whois` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/domain/dnsbl` **100**, `/v2/domain/malicious` **100**, `/v2/domain/whois` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Domain Intelligence API return?
 
